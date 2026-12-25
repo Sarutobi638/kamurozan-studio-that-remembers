@@ -1,0 +1,67 @@
+{
+  "datapack_id": "4e8710aa-cbc6-4e74-b7e3-83dbc3d0ed59",
+  "steps": [
+    {
+      "agent": "canon-keeper",
+      "step": "record check",
+      "input": "Creator dictates a new character in one line: an elder called Mama Sunbird.",
+      "output": "Checked the shared record first. Existing hits were unrelated canon (3 checked, none named Mama Sunbird). Safe to file as new."
+    },
+    {
+      "agent": "canon-keeper",
+      "step": "file character",
+      "input": "File Mama Sunbird.",
+      "output": "Filed as a clearly marked demo character memory in the shared datapack."
+    },
+    {
+      "agent": "storyboard-director",
+      "step": "read look locks",
+      "input": "Board Mama Sunbird's intro scene with the full featured cast.",
+      "output": "Pulled the locks from the same memory the Canon Keeper wrote to: Eli Hodari is the son of Sarutobi Black Owl. Locked look: real face, short braids, blue-an | Hodari dogs, in Ellis's words: \"They are dogs created from the very protective essence of "
+    },
+    {
+      "agent": "storyboard-director",
+      "step": "board scene",
+      "input": "Produce the storyboard record.",
+      "output": "Storyboard memory stored: full cast named, locks applied, Compass-4 on uniforms."
+    },
+    {
+      "agent": "script-writer",
+      "step": "confirm character",
+      "input": "Write the intro scene script.",
+      "output": "Confirmed from shared memory: DEMO STORYBOARD (illustrative, for the ContextCon demo): Intro scene for Mama Sunbird. Full featured cast name"
+    },
+    {
+      "agent": "script-writer",
+      "step": "write script",
+      "input": "Output the copy-ready script.",
+      "output": "Script memory stored with all three characters named so their slots lock."
+    },
+    {
+      "agent": "render-reviewer",
+      "step": "drift check",
+      "input": "Review a test frame: it shows a 4CHN mark and Eli Hodari with bunny ears.",
+      "output": "Flagged against memory: The compass-4 crest goes on series uniforms and replaces 4CH/4CHN on series art. Removing  | DEMO STORYBOARD (illustrative, for the ContextCon demo): Intro scene for Mama Sunbird. Ful"
+    },
+    {
+      "agent": "render-reviewer",
+      "step": "file review",
+      "input": "Record the review verdict.",
+      "output": "Review memory stored: fix the crest to Compass-4 and remove the bunny ears before posting."
+    },
+    {
+      "agent": "publisher",
+      "step": "draft caption",
+      "input": "Draft the post for the demo scene.",
+      "output": "Drafted from memory: The Black Diamond Comics logo is painted into new company art and comic scenes, visible bu | Black Diamond Comics is Ellis's house. The Hodari Tribe is his series. Sarutobi is Ellis h"
+    },
+    {
+      "agent": "publisher",
+      "step": "hold for creator",
+      "input": "Publish the demo post?",
+      "output": "Held for the creator's word. Outward posts go only on the creator's explicit approval."
+    }
+  ],
+  "conversation_id": "02352d87bc74c640a1da4c37b4603f5d",
+  "final_memory_total": 39
+}
